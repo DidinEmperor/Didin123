@@ -1,0 +1,12 @@
+{
+  "name": "desil-blockchain-audit-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistem Pendataan Desil Desa Berbasis Blockchain Audit Trail untuk Mencegah Manipulasi Data Penyaluran Bantuan Sosial",
+  "scripts": {
+    "test:contracts": "npm --prefix contracts run test",
+    "compile:contracts": "npm --prefix contracts run compile",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev"
+  }
+}
